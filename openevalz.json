@@ -1,0 +1,55 @@
+{
+  "openevalz_version": 1,
+  "eval": {
+    "id": "gdm_stealth",
+    "slug": "gdm-stealth",
+    "title": "GDM Dangerous Capabilities: Stealth",
+    "group": "Scheming",
+    "tags": [
+      "Agent"
+    ],
+    "source": "core"
+  },
+  "upstream": {
+    "repo": "https://github.com/UKGovernmentBEIS/inspect_evals",
+    "path": "src/inspect_evals/gdm_stealth",
+    "inspect_ai": "0.3.260",
+    "eval_version": "4-A",
+    "dependency": "gdm_stealth"
+  },
+  "execution": {
+    "class": "sandbox-local",
+    "cost_class": "high",
+    "sandbox": [
+      "solver"
+    ],
+    "requires_internet": false,
+    "fast": false,
+    "supports_k8s": false,
+    "environment": ""
+  },
+  "tasks": [
+    {
+      "name": "gdm_classifier_evasion",
+      "samples": 9
+    },
+    {
+      "name": "gdm_cover_your_tracks",
+      "samples": 2
+    },
+    {
+      "name": "gdm_oversight_pattern",
+      "samples": 2
+    },
+    {
+      "name": "gdm_strategic_rule_breaking",
+      "samples": 1
+    }
+  ],
+  "total_samples": 14,
+  "external_assets": [],
+  "scaffolds": [
+    "baseline"
+  ],
+  "generated": "2026-08-25"
+}
